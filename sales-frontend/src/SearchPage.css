@@ -1,0 +1,49 @@
+/* src/pages/SearchPage.css */
+.search-page-container {
+  padding: 30px;
+  direction: rtl;
+  font-family: 'Cairo', sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+.search-title {
+  text-align: center;
+  color: #1a365d;
+  margin-bottom: 20px;
+}
+.search-input {
+  display: block;
+  width: 60%;
+  margin: 0 auto 25px auto;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.table-wrapper {
+  overflow-x: auto;
+}
+.personnel-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.personnel-table th, .personnel-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+.personnel-table th {
+  background-color: #1a365d;
+  color: white;
+}
+.personnel-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+.personnel-photo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+}

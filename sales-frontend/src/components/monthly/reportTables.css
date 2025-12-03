@@ -1,0 +1,43 @@
+.report-section {
+  direction: rtl;
+  padding: 10px;
+  font-family: "Tahoma", sans-serif;
+}
+
+.table-title {
+  font-size: 18px;
+  color: #003366;
+  font-weight: bold;
+  margin: 20px 0 10px;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #003366;
+  margin-bottom: 25px;
+}
+
+.report-table th {
+  background-color: #d9e4f5;
+  border: 1px solid #003366;
+  padding: 8px;
+  font-size: 15px;
+}
+
+.report-table td {
+  border: 1px solid #003366;
+  padding: 6px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.report-table input {
+  width: 95%;
+  padding: 3px 4px;
+  border: none;
+  border-bottom: 1px solid #003366;
+  text-align: center;
+  font-size: 14px;
+  outline: none;
+}

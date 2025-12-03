@@ -1,0 +1,115 @@
+/* Overlay للخلفية الداكنة */
+.profile-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* البطاقة الرئيسية */
+.profile-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  width: 700px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow-y: auto;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  position: relative;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333333;
+  transition: all 0.3s ease-in-out;
+}
+
+/* زر الإغلاق */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ff4b5c;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  padding: 5px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.close-btn:hover {
+  background: #ff1f3d;
+}
+
+/* رأس البطاقة */
+.profile-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #007bff;
+  margin-bottom: 15px;
+}
+
+.no-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #555;
+  margin: 0 auto 15px;
+  font-size: 14px;
+}
+
+/* معلومات البطاقة */
+.profile-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px 20px;
+  margin-bottom: 20px;
+}
+
+.profile-info p {
+  background: #f7f7f7;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.05);
+}
+
+/* QR Code */
+.profile-qr {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+/* تحسين التمرير عند overflow */
+.profile-card::-webkit-scrollbar {
+  width: 8px;
+}
+
+.profile-card::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 4px;
+}
+
+.profile-card::-webkit-scrollbar-track {
+  background: transparent;
+}

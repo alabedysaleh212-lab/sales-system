@@ -1,0 +1,99 @@
+.main-report-page {
+  background: #ffffff;
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: "Tahoma", sans-serif;
+}
+
+.main-report-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+.report-meta-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.report-meta-row label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.report-meta-row select,
+.report-meta-row input {
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: 1px solid #999;
+}
+
+.sections-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.section-tab {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  background: #f5f5f5;
+  cursor: pointer;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.section-tab.active {
+  background: #004b8d;
+  color: #fff;
+  border-color: #004b8d;
+}
+
+.current-section-title {
+  text-align: center;
+  font-size: 18px;
+  margin: 15px 0;
+  color: #003366;
+}
+
+.section-content {
+  border: 2px solid #003366;
+  padding: 15px;
+  border-radius: 8px;
+  background: #ffffff;
+  min-height: 300px;
+}
+
+.report-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.report-actions button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #666;
+  background: #f0f0f0;
+  cursor: pointer;
+}
+
+.report-actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.save-button {
+  background: #008542;
+  color: #fff;
+  border-color: #006f36;
+}

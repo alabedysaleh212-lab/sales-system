@@ -1,0 +1,15 @@
+.employee-card-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; z-index: 9999;
+}
+.employee-card {
+  background-color: white; width: 520px; border-radius: 12px; padding: 20px; position: relative; box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.close-btn { position: absolute; top: 10px; right: 10px; border: none; background: none; font-size: 20px; cursor: pointer; color: #e74c3c; }
+.card-header { display: flex; align-items: center; margin-bottom: 20px; gap: 18px; }
+.card-photo { width: 120px; height: 120px; border-radius: 8px; object-fit: cover; border: 2px solid #0077cc; }
+.no-photo-card { width: 120px; height: 120px; border-radius: 8px; background-color: #ddd; display:flex;align-items:center;justify-content:center;color:#555; }
+.card-info h2 { margin: 0 0 8px 0; font-size: 20px; color: #333; }
+.card-info p { margin: 4px 0; font-size: 14px; color: #555; }
+.qr-code-section { display:flex; flex-direction:column; align-items:center; margin-top:10px; }
+.qr-code-section p { margin-top:8px; color:#333; font-size:13px; }

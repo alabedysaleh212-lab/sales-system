@@ -1,0 +1,42 @@
+.form-with-photo {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.data-entry-form {
+  flex: 2;
+}
+
+.photo-preview {
+  flex: 1;
+  text-align: center;
+}
+
+.preview-img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #007bff;
+}
+
+.photo-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #007bff;
+}
+
+.placeholder {
+  width: 200px;
+  height: 250px;
+  background-color: #f2f2f2;
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+}

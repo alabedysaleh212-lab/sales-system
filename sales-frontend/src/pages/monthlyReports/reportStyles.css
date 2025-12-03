@@ -1,0 +1,283 @@
+/* ===== غلاف الصفحة كامل ===== */
+.report-wrapper {
+  direction: rtl;
+  font-family: "Tahoma", sans-serif;
+  background: #f0f2f5;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+/* الورقة البيضاء (كأنها A4) */
+.report-shell {
+  width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #c7d3e0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  padding: 20px 25px 16px;
+}
+
+/* الشريط العلوي: زر رجوع + عنوان */
+.report-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.btn-back {
+  background: #c82333;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn-back:hover {
+  opacity: 0.9;
+}
+
+/* عنوان النموذج */
+.form-header-center {
+  text-align: center;
+  flex: 1;
+}
+
+.form-main-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.form-subtitle {
+  font-size: 14px;
+  color: #555;
+}
+
+/* خط أزرق تحت العنوان */
+.blue-line {
+  height: 3px;
+  background: #004b8d;
+  margin: 8px 0 18px;
+}
+
+/* ===== الجداول ===== */
+.table-section {
+  margin-bottom: 24px;
+}
+
+.table-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #004b8d;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: center;
+}
+
+.report-table th,
+.report-table td {
+  border: 1px solid #b5c3d1;
+  padding: 4px;
+}
+
+.report-table th {
+  background: #e4edf7;
+  font-weight: bold;
+}
+
+.report-table input {
+  width: 100%;
+  border: none;
+  padding: 3px 4px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.report-table input:focus {
+  outline: none;
+  background: #fff9d6;
+}
+
+/* ===== شريط أسفل الصفحة (تنقل وحفظ) ===== */
+.page-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.btn-next,
+.btn-prev,
+.btn-save {
+  background: #004b8d;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-prev {
+  background: #6c757d;
+}
+
+.btn-save {
+  background: #198754;
+}
+
+.btn-next:hover,
+.btn-prev:hover,
+.btn-save:hover {
+  opacity: 0.9;
+}
+
+.page-indicator {
+  font-size: 13px;
+  color: #555;
+}
+/* ===== تنسيق عام لصفحات الترجيع ===== */
+.report-page {
+  direction: rtl;
+  font-family: "Tahoma", sans-serif;
+  background: #ffffff;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 25px 30px;
+  border: 1px solid #d0d7e0;
+  border-radius: 6px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* الخط الأزرق العلوي مثل الكتيّب */
+.blue-header-line {
+  border-top: 5px solid #004b8d;
+  border-bottom: 2px solid #004b8d;
+  height: 8px;
+  margin-bottom: 15px;
+}
+
+/* عناوين بيان المتغيرات */
+.changes-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.changes-main-title {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.changes-subtitle {
+  font-size: 20px;
+  color: #b01919;
+  margin-top: 5px;
+}
+
+/* مربعات التعيين (ضباط / ضباط صف / أفراد / موظفين) */
+.appointments-box {
+  border: 1px solid #d0d7e0;
+  padding: 18px 20px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+  background: #f9fbff;
+}
+
+.appointments-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.appointments-row label {
+  min-width: 90px;
+  font-weight: bold;
+}
+
+.appointments-input {
+  flex: 1;
+  border: 1px solid #c4ccd8;
+  border-radius: 4px;
+  padding: 6px 8px;
+}
+
+/* عنوان كل جدول (1/ الضباط .. الخ) */
+.section-title-row {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* الجداول */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.report-table th,
+.report-table td {
+  border: 1px solid #c4ccd8;
+  padding: 6px 4px;
+}
+
+.report-table thead th {
+  background: #004b8d;
+  color: #fff;
+  font-weight: bold;
+}
+
+.col-label {
+  background: #f1f1f1;
+  font-weight: bold;
+}
+
+.cell-input {
+  width: 100%;
+  border: none;
+  padding: 4px;
+  text-align: center;
+  outline: none;
+}
+
+/* أزرار التنقل بين الصفحات */
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #004b8d;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #003568;
+}
+
+.btn-secondary {
+  background: #e0e4ea;
+  color: #222;
+}
+
+.btn-secondary:hover {
+  background: #ccd2dd;
+}

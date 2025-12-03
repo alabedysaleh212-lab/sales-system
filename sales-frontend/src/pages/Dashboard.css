@@ -1,0 +1,57 @@
+/* src/pages/Dashboard.css */
+
+.dashboard-background {
+  background: radial-gradient(circle at top, #001f3f, #000);
+  min-height: 100vh;
+  font-family: "Cairo", sans-serif;
+  color: #0ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dashboard-container {
+  text-align: center;
+  padding: 40px;
+  border-radius: 15px;
+  background: rgba(0, 20, 40, 0.8);
+  box-shadow: 0 0 20px #00ffff, 0 0 40px #0099ff;
+}
+
+.logo-dashboard {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+h1, h2 {
+  margin: 10px 0;
+  text-shadow: 0 0 10px #00ffff, 0 0 20px #0099ff;
+}
+
+.dashboard-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.dashboard-menu button {
+  padding: 15px 25px;
+  font-size: 16px;
+  border: 2px solid #0ff;
+  background: transparent;
+  color: #0ff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dashboard-menu button:hover {
+  background: #0ff;
+  color: #000;
+  box-shadow: 0 0 20px #00ffff;
+}

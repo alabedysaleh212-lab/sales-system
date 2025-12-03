@@ -1,0 +1,39 @@
+/* src/styles/MainSystem.css */
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background: linear-gradient(to bottom, #0d47a1, #1976d2);
+  color: white;
+}
+
+.main-container {
+  text-align: center;
+  padding-top: 100px;
+}
+
+.system-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.button-group button {
+  background-color: white;
+  color: #0d47a1;
+  font-size: 18px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button-group button:hover {
+  background-color: #bbdefb;
+  transform: scale(1.05);
+}

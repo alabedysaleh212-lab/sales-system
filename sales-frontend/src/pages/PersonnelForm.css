@@ -1,0 +1,73 @@
+/* الخلفية والتنسيق العام */
+.form-background {
+  background: radial-gradient(circle at top, #001f3f, #000);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Cairo", sans-serif;
+}
+
+.form-container {
+  background: rgba(0, 20, 40, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00ffff, 0 0 40px #0099ff;
+  width: 500px;
+  color: #0ff;
+}
+
+.form-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+/* تنسيق الحقول */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #0ff;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #00ffff;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+/* زر الحفظ */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 2px solid #0ff;
+  border-radius: 10px;
+  color: #0ff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0ff;
+  color: #000;
+  box-shadow: 0 0 20px #00ffff;
+}
